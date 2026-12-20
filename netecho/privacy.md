@@ -1,24 +1,26 @@
 ---
-title: NetCheck privacy policy
+redirect_from:
+  - /netcheck/privacy.html
+title: NetEcho privacy policy
 ---
 
-# NetCheck privacy policy
+# NetEcho privacy policy
 
 Last updated: 20 December 2026
 
-NetCheck is an iPhone app for testing networks. This policy explains what it does with information.
+NetEcho (formerly NetCheck) is an iPhone app for testing networks. This policy explains what it does with information.
 
 ## Summary
 
-- NetCheck doesn't collect personal information, and has no accounts.
+- NetEcho doesn't collect personal information, and has no accounts.
 - It has no analytics, advertising or tracking.
 - The developer doesn't receive any information from the app.
 - Your history of runs stays on your iPhone.
 
-To do its job, NetCheck sends network requests to the hosts you test and to a few outside services, listed
+To do its job, NetEcho sends network requests to the hosts you test and to a few outside services, listed
 below. Those services see your IP address and what you ask them, as with any connection on the internet.
 
-## What NetCheck sends, and to whom
+## What NetEcho sends, and to whom
 
 | Feature | Sent to | What they see |
 | --- | --- | --- |
@@ -28,7 +30,7 @@ below. Those services see your IP address and what you ask them, as with any con
 | Names for addresses in Ping, Multi-Ping and Traceroute | Your iPhone's DNS server | The addresses being looked up |
 | Whois | IANA (whois.iana.org and data.iana.org), then the registry and registrar for the domain or address | The domain or address you look up |
 
-NetCheck doesn't control these services. Their own privacy policies apply to what they receive.
+NetEcho doesn't control these services. Their own privacy policies apply to what they receive.
 
 ## What stays on your iPhone
 
@@ -43,12 +45,12 @@ your iPhone's backups if you back it up to iCloud or a computer.
 
 ## Permissions
 
-NetCheck asks for access to your local network, so it can test devices on it, such as your router. You can
+NetEcho asks for access to your local network, so it can test devices on it, such as your router. You can
 change this in the iPhone's Settings > Privacy & Security > Local Network.
 
 ## Children
 
-NetCheck doesn't collect information from anyone, including children.
+NetEcho doesn't collect information from anyone, including children.
 
 ## Changes
 

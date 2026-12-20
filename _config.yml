@@ -1,3 +1,5 @@
 title: ssmalone apps
 description: Privacy policies and support for apps by ssmalone.
 theme: jekyll-theme-primer
+plugins:
+  - jekyll-redirect-from

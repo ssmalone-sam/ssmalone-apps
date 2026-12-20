@@ -8,4 +8,4 @@ Privacy policies and support for each app.
 
 | App | Privacy | Support |
 | --- | --- | --- |
-| [NetCheck](netcheck/) | [Privacy policy](netcheck/privacy.html) | [Support](netcheck/support.html) |
+| [NetEcho](netecho/) (formerly NetCheck) | [Privacy policy](netecho/privacy.html) | [Support](netecho/support.html) |

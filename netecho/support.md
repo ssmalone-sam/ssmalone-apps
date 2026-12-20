@@ -1,19 +1,21 @@
 ---
-title: NetCheck support
+redirect_from:
+  - /netcheck/support.html
+title: NetEcho support
 ---
 
-# NetCheck support
+# NetEcho support
 
 ## Contact
 
 To report a problem, ask a question or suggest a feature, email
-[netcheck@ssmalone.net](mailto:netcheck@ssmalone.net?subject=NetCheck%20support).
+[netcheck@ssmalone.net](mailto:netcheck@ssmalone.net?subject=NetEcho%20support).
 
 If you have a GitHub account, you can also
-[open an issue on GitHub](https://github.com/ssmalone-sam/ssmalone-apps/issues/new?title=NetCheck:%20).
+[open an issue on GitHub](https://github.com/ssmalone-sam/ssmalone-apps/issues/new?title=NetEcho:%20).
 Issues are public.
 
-Please include your iPhone model, iOS version, NetCheck version (Settings > About) and what you were
+Please include your iPhone model, iOS version, NetEcho version (Settings > About) and what you were
 testing. Don't include passwords or other private details.
 
 ## Common questions
@@ -21,13 +23,13 @@ testing. Don't include passwords or other private details.
 ### Port Scan shows open ports on an address with nothing there
 
 You're probably on cellular. Mobile carriers can answer connections on behalf of addresses that don't exist,
-so ports look open when they aren't. NetCheck shows a warning when this may have happened. To scan devices
+so ports look open when they aren't. NetEcho shows a warning when this may have happened. To scan devices
 on your local network, connect to its Wi-Fi.
 
 ### Ping, Traceroute or Port Scan can't reach a device on my network
 
-NetCheck needs permission to use your local network. Turn it on in the iPhone's Settings > Privacy &
-Security > Local Network > NetCheck.
+NetEcho needs permission to use your local network. Turn it on in the iPhone's Settings > Privacy &
+Security > Local Network > NetEcho.
 
 ### Ping says the host didn't reply, but the website works
 
