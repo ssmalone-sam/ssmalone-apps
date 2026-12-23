@@ -11,6 +11,11 @@ netecho/
   index.md          NetEcho overview (formerly NetCheck)
   privacy.md        Privacy policy  → /ssmalone-apps/netecho/privacy.html
   support.md        Support         → /ssmalone-apps/netecho/support.html
+  guide/            User guide      → /ssmalone-apps/netecho/guide/
+    index.md        Getting started: Home, running a tool, sharing, History, Settings
+    <tool>.md       One page per tool (ping, multi-ping, traceroute, dns, whois, port-scan,
+                    network-scan, speed-test, cidr). The app links to these names, so keep them
+    images/         Screenshots, scaled down from the App Store set
 ```
 
 GitHub Pages builds the Markdown into HTML with Jekyll, so `privacy.md` is served as `privacy.html`.

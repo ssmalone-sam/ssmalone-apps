@@ -6,6 +6,8 @@ title: NetEcho support
 
 # NetEcho support
 
+New to NetEcho? The [user guide](guide/) explains each tool.
+
 ## Contact
 
 To report a problem, ask a question or suggest a feature, email

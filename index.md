@@ -4,8 +4,8 @@ title: Apps
 
 # Apps
 
-Privacy policies and support for each app.
+Guides, privacy policies and support for each app.
 
-| App | Privacy | Support |
-| --- | --- | --- |
-| [NetEcho](netecho/) (formerly NetCheck) | [Privacy policy](netecho/privacy.html) | [Support](netecho/support.html) |
+| App | Guide | Privacy | Support |
+| --- | --- | --- | --- |
+| [NetEcho](netecho/) (formerly NetCheck) | [User guide](netecho/guide/) | [Privacy policy](netecho/privacy.html) | [Support](netecho/support.html) |
