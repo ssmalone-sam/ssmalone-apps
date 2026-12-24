@@ -6,7 +6,7 @@ title: NetEcho privacy policy
 
 # NetEcho privacy policy
 
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
 NetEcho (formerly NetCheck) is an iPhone and iPad app for testing networks. This policy explains what it does with information.
 
@@ -16,6 +16,8 @@ NetEcho (formerly NetCheck) is an iPhone and iPad app for testing networks. This
 - It has no analytics, advertising or tracking.
 - The developer doesn't receive any information from the app.
 - Your history of runs, favorites and settings stay on your device.
+- If you run Speed Test with **M-Lab**, M-Lab publishes the test's results, including your public IP address.
+  See [Speed Test with M-Lab](#speed-test-with-m-lab).
 
 To do its job, NetEcho sends network requests to the hosts you test and to a few outside services, listed
 below. Those services see your IP address and what you ask them, as with any connection on the internet.
@@ -31,10 +33,24 @@ below. Those services see your IP address and what you ask them, as with any con
 | DNS Lookup | Your device's DNS server, or Cloudflare (1.1.1.1), Google (8.8.8.8) or Quad9 (9.9.9.9) if you choose one | The name or address you look up |
 | Names for addresses in Ping, Multi-Ping, Traceroute and Network Scan | Your device's DNS server | The addresses being looked up |
 | Whois | IANA (whois.iana.org and data.iana.org), then the registry and registrar for the domain or address | The domain or address you look up |
+| Speed Test with iperf3 Server | The iperf3 server you enter, such as a computer on your network | Your IP address and the test traffic |
+| Speed Test with M-Lab | [Measurement Lab](https://www.measurementlab.net) (locate.measurementlab.net and the nearest M-Lab server) | Your public IP address, the test traffic and its measurements, and the app's name and version. **M-Lab publishes these as open data.** See below. |
 
-The CIDR Calculator works entirely on your device and sends nothing.
+Interfaces and the CIDR Calculator work entirely on your device and send nothing.
 
 NetEcho doesn't control these services. Their own privacy policies apply to what they receive.
+
+### Speed Test with M-Lab
+
+When you choose M-Lab as Speed Test's server, the test runs against Measurement Lab (M-Lab), a free, open
+service that measures internet performance for research. M-Lab keeps each test's results and **publishes them
+as open data, including your public IP address and the date and time**, and keeps them indefinitely. M-Lab may
+also work out roughly where you are from your IP address. Anyone can download this data. NetEcho tells you this
+before your first M-Lab test, and sends M-Lab nothing else about you. M-Lab's
+[privacy policy](https://www.measurementlab.net/privacy/) applies to this data.
+
+To test speed without M-Lab, choose iperf3 Server and test against a computer of your own. To take M-Lab out of
+Speed Test altogether, turn off Settings > Privacy > M-Lab Speed Tests.
 
 ### Wi-Fi Only
 
