@@ -58,6 +58,26 @@ to use the tools over cellular.
 When a run finishes, tap the Share button at the top of the screen for Copy Results, Share as Text or Export
 CSV. Export CSV makes a spreadsheet file, one row per reply, hop, record, port or device.
 
+### Speed Test is slower than another speed test
+
+Speed tests vary with the server, the time of day and what else is using the network. With **M-Lab**, NetEcho
+tests your internet connection against the nearest M-Lab server on one connection, so it can read a little lower
+than tests that use several connections. With **iperf3 Server**, it tests only your own network, such as your
+Wi-Fi, against a computer you run iperf3 on, so it doesn't measure your internet connection at all. Try again a
+few times, close to the router. The [Speed Test guide](guide/speed-test.html) explains both.
+
+### Speed Test can't connect to my iperf3 server
+
+Check that `iperf3 -s` is running on the computer, the address and port (5201 unless you changed it) are right,
+and the computer's firewall allows the port. NetEcho also needs permission to use your local network (see
+above). An iperf3 server runs one test at a time, so wait if another test is running.
+
+### Does M-Lab publish my IP address?
+
+Yes. M-Lab publishes each test's results as open data, including your public IP address and the date and time.
+NetEcho tells you before your first M-Lab test. To avoid it, test against an iperf3 server of your own, or turn
+off Settings > Privacy > M-Lab Speed Tests. See the [privacy policy](privacy.html#speed-test-with-m-lab).
+
 ### Ping says the host didn't reply, but the website works
 
 Many servers and firewalls block ping. A host can be working normally and still not answer it.
