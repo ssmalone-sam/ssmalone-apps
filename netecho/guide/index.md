@@ -75,7 +75,7 @@ The **History** tab keeps your last 500 runs, on this device only.
 - **Appearance**: Theme (System, Light or Dark) and the App Icon.
 - **Network > Wi-Fi Only**: the tools run only on Wi-Fi or a wired connection, never on cellular. A run stops
   if the connection moves to cellular.
-- **Privacy > Show public IP**: turn off to stop asking ipify.org for your public IP.
+- **Privacy > Show Public IP**: turn off to stop asking ipify.org for your public IP.
 - **Privacy > M-Lab Speed Tests**: turn off to take M-Lab out of Speed Test, as M-Lab publishes each test's
   results with your IP address. Speed Test then only tests against iperf3 servers you run.
 - **About**: the version, this guide, the [privacy policy](../privacy.html), [support](../support.html), and

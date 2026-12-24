@@ -29,7 +29,7 @@ below. Those services see your IP address and what you ask them, as with any con
 | Ping, Multi-Ping, Traceroute, Port Scan | The host or address you enter, and the routers on the way to it | Your IP address and the test traffic |
 | Network Scan | Every address on the local network you're connected to (Wi-Fi or wired): a ping, and a connection attempt on ports 80, 443, 445 and 62078 | Devices on your network see your device's local address and the scan traffic. Nothing leaves your local network. |
 | Device names in Network Scan | Devices on your local network, using Bonjour | NetEcho listens for the names and types devices announce, such as printers, speakers and Apple TVs. This stays on your local network. |
-| Public IP on Home | [ipify](https://www.ipify.org) (api.ipify.org, and api6.ipify.org when your network has IPv6) | Your public IPv4 and IPv6 addresses. Asked when the app opens and when your connection changes. Turn it off in Settings > Privacy > Show public IP. |
+| Public IP on Home | [ipify](https://www.ipify.org) (api.ipify.org, and api6.ipify.org when your network has IPv6) | Your public IPv4 and IPv6 addresses. Asked when the app opens and when your connection changes. Turn it off in Settings > Privacy > Show Public IP. |
 | DNS Lookup | Your device's DNS server, or Cloudflare (1.1.1.1), Google (8.8.8.8) or Quad9 (9.9.9.9) if you choose one | The name or address you look up |
 | Names for addresses in Ping, Multi-Ping, Traceroute and Network Scan | Your device's DNS server | The addresses being looked up |
 | Whois | IANA (whois.iana.org and data.iana.org), then the registry and registrar for the domain or address | The domain or address you look up |

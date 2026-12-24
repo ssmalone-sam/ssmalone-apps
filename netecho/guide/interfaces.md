@@ -32,7 +32,7 @@ The page reads the networks again whenever the connection changes. Pull down to 
 | Broadcast | The address that reaches every device on the network. |
 | Other End | For a VPN or other point-to-point link, the address at the far end. |
 | Router | The gateway the network uses to reach other networks. |
-| Public IP | The address the internet sees, for the network in use (if Settings > Privacy > Show public IP is on). |
+| Public IP | The address the internet sees, for the network in use (if Settings > Privacy > Show Public IP is on). |
 
 **IPv6** lists each IPv6 address with its prefix length and scope: **Global** addresses reach the internet,
 **Unique local** ones (fd…) stay inside your network, and **Link-local** ones (fe80…) only reach the same link.

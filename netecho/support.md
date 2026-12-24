@@ -11,7 +11,7 @@ New to NetEcho? The [user guide](guide/) explains each tool.
 ## Contact
 
 To report a problem, ask a question or suggest a feature, email
-[netcheck@ssmalone.net](mailto:netcheck@ssmalone.net?subject=NetEcho%20support).
+[netecho@ssmalone.net](mailto:netecho@ssmalone.net?subject=NetEcho%20support).
 
 If you have a GitHub account, you can also
 [open an issue on GitHub](https://github.com/ssmalone-sam/ssmalone-apps/issues/new?title=NetEcho:%20).
