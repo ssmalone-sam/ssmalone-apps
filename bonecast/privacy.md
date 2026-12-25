@@ -1,0 +1,55 @@
+---
+title: Bonecast privacy policy
+---
+
+# Bonecast privacy policy
+
+Last updated: 25 December 2026
+
+Bonecast is an iPhone app for rolling dice. This policy explains what it does with information.
+
+## Summary
+
+- Bonecast doesn't collect any information about you, and has no accounts.
+- It has no analytics, advertising or tracking.
+- It doesn't connect to the internet.
+- Your settings stay on your device.
+
+## What stays on your device
+
+Bonecast saves these settings so they're there the next time you open it:
+
+- the number of dice
+- the colors of the dice and pips
+- the background
+
+They're stored in the app's own storage. Your rolls aren't saved. Like other app data, the settings are included in your
+iPhone's backups if you back it up to iCloud or a computer. Deleting the app deletes them from your iPhone.
+
+## Permissions
+
+Bonecast doesn't ask for any permissions, such as your location, camera, photos or contacts. It notices when you shake
+your iPhone only so it can roll the dice, and doesn't record it.
+
+## Information from Apple
+
+If you've chosen in your iPhone's settings to share analytics with app developers, Apple may give the developer crash
+reports and usage statistics about the app. These don't identify you.
+[Apple's privacy policy](https://www.apple.com/legal/privacy/) applies to them.
+
+## If you contact support
+
+If you send an email, the developer receives your email address and whatever you write, and uses them only to answer you
+and fix problems.
+
+## Children
+
+Bonecast doesn't collect information from anyone, including children.
+
+## Changes
+
+If this policy changes, the new version will be posted here with a new "Last updated" date.
+
+## Contact
+
+Questions about this policy: email [bonecast@ssmalone.net](mailto:bonecast@ssmalone.net?subject=Bonecast%20privacy).
