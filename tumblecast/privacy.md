@@ -1,23 +1,25 @@
 ---
-title: Bonecast privacy policy
+redirect_from:
+  - /bonecast/privacy.html
+title: TumbleCast privacy policy
 ---
 
-# Bonecast privacy policy
+# TumbleCast privacy policy
 
 Last updated: 25 December 2026
 
-Bonecast is an iPhone app for rolling dice. This policy explains what it does with information.
+TumbleCast is an iPhone app for rolling dice. This policy explains what it does with information.
 
 ## Summary
 
-- Bonecast doesn't collect any information about you, and has no accounts.
+- TumbleCast doesn't collect any information about you, and has no accounts.
 - It has no analytics, advertising or tracking.
 - It doesn't connect to the internet.
 - Your settings stay on your device.
 
 ## What stays on your device
 
-Bonecast saves these settings so they're there the next time you open it:
+TumbleCast saves these settings so they're there the next time you open it:
 
 - the number of dice
 - the colors of the dice and pips
@@ -28,7 +30,7 @@ iPhone's backups if you back it up to iCloud or a computer. Deleting the app del
 
 ## Permissions
 
-Bonecast doesn't ask for any permissions, such as your location, camera, photos or contacts. It notices when you shake
+TumbleCast doesn't ask for any permissions, such as your location, camera, photos or contacts. It notices when you shake
 your iPhone only so it can roll the dice, and doesn't record it.
 
 ## Information from Apple
@@ -44,7 +46,7 @@ and fix problems.
 
 ## Children
 
-Bonecast doesn't collect information from anyone, including children.
+TumbleCast doesn't collect information from anyone, including children.
 
 ## Changes
 
@@ -52,4 +54,4 @@ If this policy changes, the new version will be posted here with a new "Last upd
 
 ## Contact
 
-Questions about this policy: email [bonecast@ssmalone.net](mailto:bonecast@ssmalone.net?subject=Bonecast%20privacy).
+Questions about this policy: email [tumblecast@ssmalone.net](mailto:tumblecast@ssmalone.net?subject=TumbleCast%20privacy).

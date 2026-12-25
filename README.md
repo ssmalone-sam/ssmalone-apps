@@ -7,10 +7,10 @@ Privacy policies, support pages and other public information for apps, published
 
 ```
 index.md            List of apps
-bonecast/
-  index.md          Bonecast overview
-  privacy.md        Privacy policy  → /ssmalone-apps/bonecast/privacy.html
-  support.md        Support         → /ssmalone-apps/bonecast/support.html
+tumblecast/
+  index.md          TumbleCast overview
+  privacy.md        Privacy policy  → /ssmalone-apps/tumblecast/privacy.html
+  support.md        Support         → /ssmalone-apps/tumblecast/support.html
 netecho/
   index.md          NetEcho overview (formerly NetCheck)
   privacy.md        Privacy policy  → /ssmalone-apps/netecho/privacy.html

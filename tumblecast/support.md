@@ -1,16 +1,18 @@
 ---
-title: Bonecast support
+redirect_from:
+  - /bonecast/support.html
+title: TumbleCast support
 ---
 
-# Bonecast support
+# TumbleCast support
 
 ## Contact
 
 To report a problem, ask a question or suggest a feature, email
-[bonecast@ssmalone.net](mailto:bonecast@ssmalone.net?subject=Bonecast%20support).
+[tumblecast@ssmalone.net](mailto:tumblecast@ssmalone.net?subject=TumbleCast%20support).
 
 If you have a GitHub account, you can also
-[open an issue on GitHub](https://github.com/ssmalone-sam/ssmalone-apps/issues/new?title=Bonecast:%20).
+[open an issue on GitHub](https://github.com/ssmalone-sam/ssmalone-apps/issues/new?title=TumbleCast:%20).
 Issues are public.
 
 Please include your iPhone model, iOS version and what you were doing. Don't include passwords or other private details.
@@ -37,7 +39,7 @@ down.
 
 ### Why did the pips change color by themselves?
 
-If the dice and pips would be the same color, you couldn't see the pips. Bonecast changes the other one to black or white
+If the dice and pips would be the same color, you couldn't see the pips. TumbleCast changes the other one to black or white
 so they stay visible.
 
 ### How do I go back to white dice with black pips?
@@ -56,7 +58,7 @@ Vibration**. The vibration is light, so it's easy to miss while shaking.
 
 ### The dice don't move when I roll
 
-If **Reduce Motion** is on in your iPhone's Settings > Accessibility > Motion, Bonecast skips the animation and shows the
+If **Reduce Motion** is on in your iPhone's Settings > Accessibility > Motion, TumbleCast skips the animation and shows the
 result right away.
 
 ### Are the rolls fair?
@@ -64,6 +66,6 @@ result right away.
 Yes. Each die is rolled separately using your iPhone's random number generator, and every number from 1 to 6 is equally
 likely. Earlier rolls don't affect later ones.
 
-### Does Bonecast work offline?
+### Does TumbleCast work offline?
 
 Yes. It never uses the internet. See the [privacy policy](privacy.html).
