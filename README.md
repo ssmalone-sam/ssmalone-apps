@@ -12,7 +12,8 @@ tumblecast/
   privacy.md        Privacy policy  → /ssmalone-apps/tumblecast/privacy.html
   support.md        Support         → /ssmalone-apps/tumblecast/support.html
 netecho/
-  index.md          NetEcho overview (formerly NetCheck)
+  index.html        NetEcho's product page (formerly NetCheck): plain HTML with its own styles, not the site theme
+  images/           The product page's icon, screenshots and font (Figtree, with its license)
   privacy.md        Privacy policy  → /ssmalone-apps/netecho/privacy.html
   support.md        Support         → /ssmalone-apps/netecho/support.html
   guide/            User guide      → /ssmalone-apps/netecho/guide/
@@ -26,7 +27,8 @@ GitHub Pages builds the Markdown into HTML with Jekyll, so `privacy.md` is serve
 
 ## Adding an app
 
-1. Make a folder named after the app, with `index.md`, `privacy.md` and `support.md`. Copy NetEcho's as a start.
+1. Make a folder named after the app, with `index.md`, `privacy.md` and `support.md`. Copy NetEcho's
+   privacy and support pages as a start.
 2. Rewrite the privacy policy for what that app actually does with data. Each app needs its own.
 3. Add the app to `index.md`.
 4. Give App Store Connect the full URLs of the privacy and support pages.
