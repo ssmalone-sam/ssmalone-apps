@@ -6,7 +6,7 @@ title: TumbleCast privacy policy
 
 # TumbleCast privacy policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 TumbleCast is an iPhone app for rolling dice. This policy explains what it does with information.
 
@@ -15,18 +15,19 @@ TumbleCast is an iPhone app for rolling dice. This policy explains what it does 
 - TumbleCast doesn't collect any information about you, and has no accounts.
 - It has no analytics, advertising or tracking.
 - It doesn't connect to the internet.
-- Your settings stay on your device.
+- Your settings and last roll stay on your device.
 
 ## What stays on your device
 
-TumbleCast saves these settings so they're there the next time you open it:
+TumbleCast saves these so they're there the next time you open it:
 
 - the number of dice
 - the colors of the dice and pips
 - the background
+- your last roll, which each new roll replaces
 
-They're stored in the app's own storage. Your rolls aren't saved. Like other app data, the settings are included in your
-iPhone's backups if you back it up to iCloud or a computer. Deleting the app deletes them from your iPhone.
+They're stored in the app's own storage. No earlier rolls are kept. Like other app data, they're included
+in your iPhone's backups if you back it up to iCloud or a computer. Deleting the app deletes them from your iPhone.
 
 ## Permissions
 
