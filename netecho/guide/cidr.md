@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: CIDR Calculator · NetEcho user guide
+description: "Work out a subnet’s range, netmask and size, offline."
 ---
 
 # CIDR Calculator
-
-[User guide](./) › CIDR Calculator
 
 ## What it does
 

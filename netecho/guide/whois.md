@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Whois · NetEcho user guide
+description: "See who a domain or IP address is registered to."
 ---
 
 # Whois
-
-[User guide](./) › Whois
 
 ## What it does
 

@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Ping · NetEcho user guide
+description: "See if a host answers, how fast and how steadily."
 ---
 
 # Ping
-
-[User guide](./) › Ping
 
 <img src="images/iphone-ping.jpg" alt="Ping on iPhone" width="300">
 

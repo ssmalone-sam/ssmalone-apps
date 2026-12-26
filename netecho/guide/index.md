@@ -1,5 +1,7 @@
 ---
+layout: netecho
 title: NetEcho user guide
+description: "How to use NetEcho: Home, running a tool, sharing results, History and Settings."
 ---
 
 # NetEcho user guide
@@ -7,14 +9,7 @@ title: NetEcho user guide
 NetEcho is a set of network tools for iPhone and iPad. This page covers the parts every tool shares. Each
 tool has its own page:
 
-| Tests: measure the network now | Lookups: facts about names and addresses |
-| --- | --- |
-| [Ping](ping.html): reachability and latency | [Interfaces](interfaces.html): every network interface |
-| [Multi-Ping](multi-ping.html): monitor many hosts | [DNS Lookup](dns.html): query DNS records |
-| [Traceroute](traceroute.html): map the network path | [Whois](whois.html): domain and IP ownership |
-| [Port Scan](port-scan.html): find open ports | [CIDR Calculator](cidr.html): subnets and netmasks |
-| [Network Scan](network-scan.html): find devices on this network | |
-| [Speed Test](speed-test.html): download and upload speed | |
+<div id="tools"></div>
 
 In the app, tap **?** at the top of any tool for a short summary of it, which works without an internet
 connection, and a link to its page here.

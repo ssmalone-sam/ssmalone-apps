@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Traceroute · NetEcho user guide
+description: "Follow the path to a host, one router at a time."
 ---
 
 # Traceroute
-
-[User guide](./) › Traceroute
 
 <img src="images/iphone-traceroute.jpg" alt="Traceroute on iPhone" width="300">
 

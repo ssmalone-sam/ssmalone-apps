@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: DNS Lookup · NetEcho user guide
+description: "Read a domain’s records, or find an address’s name."
 ---
 
 # DNS Lookup
-
-[User guide](./) › DNS Lookup
 
 <img src="images/iphone-dns-lookup.jpg" alt="DNS Lookup on iPhone" width="300">
 

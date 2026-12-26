@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Port Scan · NetEcho user guide
+description: "Check which services a device offers."
 ---
 
 # Port Scan
-
-[User guide](./) › Port Scan
 
 ## What it does
 

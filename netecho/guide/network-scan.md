@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Network Scan · NetEcho user guide
+description: "Find the devices on your Wi-Fi, with names and types."
 ---
 
 # Network Scan
-
-[User guide](./) › Network Scan
 
 ## What it does
 

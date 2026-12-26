@@ -1,7 +1,9 @@
 ---
 redirect_from:
   - /netcheck/support.html
+layout: netecho
 title: NetEcho support
+description: "Contact NetEcho support, and answers to common questions."
 ---
 
 # NetEcho support

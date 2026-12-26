@@ -1,7 +1,9 @@
 ---
 redirect_from:
   - /netcheck/privacy.html
+layout: netecho
 title: NetEcho privacy policy
+description: "What NetEcho sends, to whom, and what stays on your device."
 ---
 
 # NetEcho privacy policy

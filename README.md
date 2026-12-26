@@ -12,7 +12,8 @@ tumblecast/
   privacy.md        Privacy policy  → /ssmalone-apps/tumblecast/privacy.html
   support.md        Support         → /ssmalone-apps/tumblecast/support.html
 netecho/
-  index.html        NetEcho's product page (formerly NetCheck): plain HTML with its own styles, not the site theme
+  index.html        NetEcho's product page (formerly NetCheck): HTML, using site.css and some styles of its own
+  site.css          Styles shared by all of NetEcho's pages
   images/           The product page's icon, screenshots and font (Figtree, with its license)
   privacy.md        Privacy policy  → /ssmalone-apps/netecho/privacy.html
   support.md        Support         → /ssmalone-apps/netecho/support.html
@@ -24,6 +25,10 @@ netecho/
 ```
 
 GitHub Pages builds the Markdown into HTML with Jekyll, so `privacy.md` is served as `privacy.html`.
+
+NetEcho's guide, privacy and support pages use `_layouts/netecho.html`, set with `layout: netecho` at the top of each.
+Its list of tools is in `_data/netecho_tools.yml`: add a tool there and it appears on the product page, on the guide's
+start page and in the guide's menu. Other apps' pages use the site's theme.
 
 ## Adding an app
 

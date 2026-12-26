@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Interfaces · NetEcho user guide
+description: "Everything iOS shares about each connected network."
 ---
 
 # Interfaces
-
-[User guide](./) › Interfaces
 
 ## What it does
 

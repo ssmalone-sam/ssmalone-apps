@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Multi-Ping · NetEcho user guide
+description: "Watch up to 20 hosts at once: up, slow or down."
 ---
 
 # Multi-Ping
-
-[User guide](./) › Multi-Ping
 
 ## What it does
 

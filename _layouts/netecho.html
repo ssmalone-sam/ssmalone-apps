@@ -1,0 +1,40 @@
+{%- comment -%} NetEcho's guide, privacy and support pages. The first heading goes in the navy band. {%- endcomment -%}
+{%- assign base = '/netecho/' | relative_url -%}
+{%- assign slug = page.name | remove: '.md' -%}
+{%- assign current = nil -%}
+{%- for group in site.data.netecho_tools -%}{%- for t in group.tools -%}{%- if t.slug == slug -%}{%- assign current = t -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- assign parts = content | split: '</h1>' -%}
+{%- capture tools -%}{%- include netecho-tools.html -%}{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<link rel="icon" type="image/png" href="{{ base }}images/icon.png">
+<link rel="apple-touch-icon" href="{{ base }}images/icon.png">
+<link rel="stylesheet" href="{{ base }}site.css?v={{ site.time | date: '%s' }}">
+</head><body>
+<header class="hero small"><div class="in">
+<nav aria-label="Main"><a class="brand" href="{{ base }}"><img src="{{ base }}images/icon.png" alt="">NetEcho</a><a href="{{ base }}guide/"{% if page.url contains '/guide/' %} aria-current="page"{% endif %}>Guide</a><a href="{{ base }}privacy.html"{% if slug == 'privacy' %} aria-current="page"{% endif %}>Privacy</a><a href="{{ base }}support.html"{% if slug == 'support' %} aria-current="page"{% endif %}>Support</a></nav>
+<svg class="rings" viewBox="0 0 1500 1500" fill="none" aria-hidden="true"><circle cx="750" cy="750" r="250" stroke="#fff" stroke-width="34" opacity=".9"/><circle cx="750" cy="750" r="390" stroke="#5b9bff" stroke-width="34"/><circle cx="750" cy="750" r="540" stroke="#5b9bff" stroke-width="26" opacity=".32"/><circle cx="750" cy="750" r="690" stroke="#5b9bff" stroke-width="20" opacity=".16"/><circle cx="1026" cy="474" r="62" fill="#30d158" stroke="#10213d" stroke-width="22"/></svg>
+<div class="title">{% if current %}<a class="crumb" href="{{ base }}guide/">User guide</a>{% endif %}
+<div>{% if current %}<svg viewBox="0 0 24 24" style="background:{{ current.color }}" aria-hidden="true">{{ current.icon }}</svg>{% endif %}{{ parts[0] }}</h1></div></div>
+</div></header>
+<div class="page">
+<details class="side" open>{% if current %}<summary>All tools</summary>{% for group in site.data.netecho_tools %}{% for t in group.tools %}<a href="{{ base }}guide/{{ t.slug }}.html"{% if t.slug == slug %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24" style="background:{{ t.color }}" aria-hidden="true">{{ t.icon }}</svg>{{ t.name }}</a>{% endfor %}{% endfor %}{% else %}<summary>On this page</summary>{% endif %}</details>
+<main class="doc">
+{{ parts[1] | replace: '<div id="tools"></div>', tools }}
+</main></div>
+<footer><div class="in"><p>NetEcho for iPhone and iPad</p><a href="{{ base }}guide/">User guide</a><a href="{{ base }}privacy.html">Privacy policy</a><a href="{{ base }}support.html">Support</a><a href="mailto:netecho@ssmalone.net">netecho@ssmalone.net</a></div></footer>
+<script>{
+const side=document.querySelector('.side'),doc=document.querySelector('.doc');
+if(!side.querySelector('a'))for(const h of doc.querySelectorAll('h2[id],h3[id]')){const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;if(h.tagName==='H3')a.className='sub';side.append(a)}
+const wide=matchMedia('(min-width:901px)'),fit=()=>side.open=wide.matches;fit();wide.addEventListener('change',fit);
+for(const t of doc.querySelectorAll('table')){t.classList.add('stack');const h=[...t.rows[0].cells].map(c=>c.textContent);for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>{if(i)c.dataset.l=h[i]})}
+}</script>
+</body></html>

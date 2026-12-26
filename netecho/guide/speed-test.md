@@ -1,10 +1,10 @@
 ---
+layout: netecho
 title: Speed Test · NetEcho user guide
+description: "Time your internet connection, or your own network."
 ---
 
 # Speed Test
-
-[User guide](./) › Speed Test
 
 <img src="images/iphone-speed-test.jpg" alt="Speed Test on iPhone" width="300">
 
