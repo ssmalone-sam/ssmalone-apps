@@ -1,0 +1,38 @@
+# Dayspan's tabs, in the order the app shows them. Used by dayspan/index.md, dayspan/guide/index.md and
+# _layouts/dayspan.html. slug is the guide page's name.
+- name: The tabs
+  caption: What each one shows
+  tabs:
+    - name: Today
+      slug: today
+      text: "The sun arc, the temperature, the next 24 hours, rain, UV and 7 days."
+      color: "#c25400"
+      icon: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
+    - name: Daylight
+      slug: daylight
+      text: "Sunrise, sunset and the moon for any date, and the year in charts."
+      color: "#8a5a00"
+      icon: '<path d="M3 19h18M6 19a6 6 0 0 1 12 0M12 4v5M9.5 6.5 12 4l2.5 2.5"/>'
+    - name: Map
+      slug: map
+      text: "Radar, rain and snow, clouds, storm warnings and storm tracks."
+      color: "#0b7a6e"
+      icon: '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/>'
+    - name: Alerts
+      slug: alerts
+      text: "Weather alerts for your place, and the rest of the U.S."
+      color: "#b0174f"
+      icon: '<path d="M12 3 2 20h20L12 3zM12 10v4M12 17h.01"/>'
+- name: Around the app
+  caption: Places and settings
+  tabs:
+    - name: Places
+      slug: places
+      text: "Search, your location, saved places and recent ones."
+      color: "#0058c4"
+      icon: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'
+    - name: More
+      slug: more
+      text: "Appearance, the app icon, the weather animation, and About."
+      color: "#4a5a6a"
+      icon: '<circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>'

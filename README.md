@@ -11,6 +11,15 @@ tumblecast/
   index.md          TumbleCast overview
   privacy.md        Privacy policy  → /ssmalone-apps/tumblecast/privacy.html
   support.md        Support         → /ssmalone-apps/tumblecast/support.html
+dayspan/
+  index.md          Dayspan Weather's start page: what it is, its tabs and links
+  site.css          Styles shared by all of Dayspan's pages (NetEcho's, in the app's colours)
+  images/icon.png   The app icon, for the menu and the browser tab
+  privacy.md        Privacy policy  → /ssmalone-apps/dayspan/privacy.html
+  support.md        Support         → /ssmalone-apps/dayspan/support.html
+  guide/            User guide      → /ssmalone-apps/dayspan/guide/
+    index.md        Getting started: places, refreshing, the alerts banner, location permission
+    <page>.md       One page per tab (today, daylight, map, alerts) and for places and more
 netecho/
   index.html        NetEcho's product page (formerly NetCheck): HTML, using site.css and some styles of its own
   site.css          Styles shared by all of NetEcho's pages
@@ -28,7 +37,8 @@ GitHub Pages builds the Markdown into HTML with Jekyll, so `privacy.md` is serve
 
 NetEcho's guide, privacy and support pages use `_layouts/netecho.html`, set with `layout: netecho` at the top of each.
 Its list of tools is in `_data/netecho_tools.yml`: add a tool there and it appears on the product page, on the guide's
-start page and in the guide's menu. Other apps' pages use the site's theme.
+start page and in the guide's menu. Dayspan's pages work the same way, with `_layouts/dayspan.html` (`layout: dayspan`), its pages listed in
+`_data/dayspan_tabs.yml` and drawn by `_includes/dayspan-tabs.html`. Other apps' pages use the site's theme.
 
 ## Adding an app
 
