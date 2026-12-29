@@ -26,7 +26,7 @@ the station's name and code, how far away it is and when it took the reading, su
 Airport (KMEM) · 7 mi · 7:54 PM", or "NWS forecast for 9 PM".
 
 Behind the arc, the current weather is drawn faintly: clouds, rain, snow, storms or a clear night's stars. Turn
-it off in [More > Settings](more.html#settings). On Dec 25, a Christmas tree stands behind it too.
+it off in [More > Settings](more.html#settings). On Dec 25, a Christmas tree stands behind it too, and on New Year's Eve, from 10 PM until 1 AM, fireworks go off.
 
 Station readings can be 15 to 30 minutes old by the time the National Weather Service publishes them.
 
@@ -56,5 +56,5 @@ city. It's shown when today's forecast is out. Tap **ⓘ** for what each level m
 One row a day, with the day's length, the sky, the chance of rain or snow (from 20%), and the low and high. The
 bar between them shows the day's range on one scale for the whole week, so warm and cold days stand out.
 
-In the evening, the first row is **Tonight**, with only a low. Tap a row for the National Weather Service's
+On Dec 25 the row has a string of lights, and on Jan 1 the new year sits faintly behind it. In the evening, the first row is **Tonight**, with only a low. Tap a row for the National Weather Service's
 forecast text, wind, and that day's sunrise and sunset.
