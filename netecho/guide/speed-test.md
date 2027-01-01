@@ -61,7 +61,11 @@ For iperf3 Server, the options are:
   downloading or uploading.
 - **Retransmits** (iperf3 only, when the server reports them): data sent again because it was lost. A few are
   normal; many suggest a weak signal or a busy network.
-- **Details**: the server (for M-Lab, its city and site), the length and the data moved.
+- **Details**: the server, the number of streams, the length and the data moved. For M-Lab, **Server** shows
+  where the server is and **Host** its full name, such as `mlab3-dfw03.mlab-oti.measurement-lab.org`. Touch and
+  hold **Host** to copy the name.
+  A note underneath says how the location was found. When M-Lab doesn't give the server's city, NetEcho estimates it
+  from the airport code in the server's name, such as `ind` for Indianapolis, so it's only approximate.
 
 ## Common problems
 
