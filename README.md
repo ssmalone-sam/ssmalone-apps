@@ -11,39 +11,25 @@ tumblecast/
   index.md          TumbleCast overview
   privacy.md        Privacy policy  → /ssmalone-apps/tumblecast/privacy.html
   support.md        Support         → /ssmalone-apps/tumblecast/support.html
-dayspan/
-  index.md          Dayspan Weather's start page: what it is, its tabs and links
-  site.css          Styles shared by all of Dayspan's pages (NetEcho's, in the app's colours)
-  images/icon.png   The app icon, for the menu and the browser tab
-  privacy.md        Privacy policy  → /ssmalone-apps/dayspan/privacy.html
-  support.md        Support         → /ssmalone-apps/dayspan/support.html
-  guide/            User guide      → /ssmalone-apps/dayspan/guide/
-    index.md        Getting started: places, refreshing, the alerts banner, location permission
-    <page>.md       One page per tab (today, daylight, map, alerts) and for places and more
-netecho/
-  index.html        NetEcho's product page (formerly NetCheck): HTML, using site.css and some styles of its own
-  site.css          Styles shared by all of NetEcho's pages
-  images/           The product page's icon, screenshots and font (Figtree, with its license)
-  privacy.md        Privacy policy  → /ssmalone-apps/netecho/privacy.html
-  support.md        Support         → /ssmalone-apps/netecho/support.html
-  guide/            User guide      → /ssmalone-apps/netecho/guide/
-    index.md        Getting started: Home, running a tool, sharing, History, Settings
-    <tool>.md       One page per tool (ping, multi-ping, traceroute, dns, whois, port-scan,
-                    network-scan, speed-test, cidr). The app links to these names, so keep them
-    images/         Screenshots, scaled down from the App Store set
+dayspan/, netecho/  Redirects only (see below)
 ```
 
 GitHub Pages builds the Markdown into HTML with Jekyll, so `privacy.md` is served as `privacy.html`.
 
-NetEcho's guide, privacy and support pages use `_layouts/netecho.html`, set with `layout: netecho` at the top of each.
-Its list of tools is in `_data/netecho_tools.yml`: add a tool there and it appears on the product page, on the guide's
-start page and in the guide's menu. Dayspan's pages work the same way, with `_layouts/dayspan.html` (`layout: dayspan`), its pages listed in
-`_data/dayspan_tabs.yml` and drawn by `_includes/dayspan-tabs.html`. Other apps' pages use the site's theme.
+## Dayspan and NetEcho moved to ssmalone.net
+
+On 2027-01-01 Dayspan's and NetEcho's pages (product page, user guide, privacy policy and support) moved to the
+[ss-website](https://github.com/ssmalone-sam/ss-website) repo, served by Vercel at <https://ssmalone.net/dayspan/> and
+<https://ssmalone.net/netecho/>, with the same file names. Edit them there.
+
+Each of their pages here is now a stub with `redirect_to:` in its front matter, so the old addresses, which older app
+builds and App Store Connect may still use, send visitors to the same page on ssmalone.net. NetEcho's `/netcheck/`
+addresses still redirect too, through `redirect_from`. Keep the stubs for as long as anything might link to them.
 
 ## Adding an app
 
-1. Make a folder named after the app, with `index.md`, `privacy.md` and `support.md`. Copy NetEcho's
-   privacy and support pages as a start.
+1. Make a folder named after the app, with `index.md`, `privacy.md` and `support.md`. Copy TumbleCast's pages as a
+   start, or NetEcho's privacy and support pages in the ss-website repo.
 2. Rewrite the privacy policy for what that app actually does with data. Each app needs its own.
 3. Add the app to `index.md`.
 4. Give App Store Connect the full URLs of the privacy and support pages.
